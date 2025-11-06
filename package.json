@@ -1,17 +1,17 @@
 {
-	"name": "n8n-nodes-namecheap",
-	"version": "0.1.2",
-	"description": "n8n community node for Namecheap API - domain registration, DNS management, and nameserver configuration",
+	"name": "n8n-nodes-code-build",
+	"version": "0.1.0",
+	"description": "n8n community node for AI-powered code building with Claude",
 	"license": "MIT",
-	"homepage": "https://github.com/joshuarileydev/n8n-nodes-namecheap#readme",
+	"homepage": "https://github.com/joshuarileydev/n8n-nodes-code-build#readme",
 	"keywords": [
 		"n8n-community-node-package",
 		"n8n",
-		"namecheap",
-		"domain",
-		"dns",
-		"domain-registration",
-		"nameservers"
+		"code-build",
+		"claude",
+		"ai",
+		"development",
+		"automation"
 	],
 	"author": {
 		"name": "Joshua Riley",
@@ -19,7 +19,7 @@
 	},
 	"repository": {
 		"type": "git",
-		"url": "https://github.com/joshuarileydev/n8n-nodes-namecheap.git"
+		"url": "https://github.com/joshuarileydev/n8n-nodes-code-build.git"
 	},
 	"scripts": {
 		"build": "n8n-node build",
@@ -36,10 +36,10 @@
 		"n8nNodesApiVersion": 1,
 		"strict": true,
 		"credentials": [
-			"dist/credentials/NamecheapApi.credentials.js"
+			"dist/credentials/CodeBuildApi.credentials.js"
 		],
 		"nodes": [
-			"dist/nodes/Namecheap/Namecheap.node.js"
+			"dist/nodes/CodeBuild/CodeBuild.node.js"
 		]
 	},
 	"devDependencies": {
@@ -51,5 +51,9 @@
 	},
 	"peerDependencies": {
 		"n8n-workflow": "*"
+	},
+	"dependencies": {
+		"@types/libsodium-wrappers": "^0.7.14",
+		"libsodium-wrappers": "^0.7.15"
 	}
 }
