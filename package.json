@@ -19,7 +19,7 @@
 	},
 	"repository": {
 		"type": "git",
-		"url": "https://github.com/joshuarileydev/n8n-nodes-code-build.git"
+		"url": "git+https://github.com/joshuarileydev/n8n-nodes-code-build.git"
 	},
 	"scripts": {
 		"build": "n8n-node build",
